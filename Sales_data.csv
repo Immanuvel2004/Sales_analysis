@@ -1,0 +1,15 @@
+Date,Product,Category,Price,Quantity
+2024-01-01,Laptop,Electronics,50000,2
+2024-01-02,Phone,Electronics,20000,3
+2024-01-03,Shirt,Clothing,1500,5
+2024-02-01,Laptop,Electronics,50000,1
+2024-02-05,Shoes,Clothing,3000,4
+2024-03-01,Phone,Electronics,20000,2
+2024-03-10,Shirt,Clothing,1500,6
+2024-03-15,Laptop,Electronics,50000,3
+2024-03-15,Laptop,Electronics,50000,3
+2024-04-01,,Electronics,45000,2
+2024-04-02,Tablet,,30000,1
+2024-04-03,Watch,Accessories,,2
+2024-04-04,Headphones,Electronics,2500,
+2024-04-05,Phone,Electronics,20000,3
